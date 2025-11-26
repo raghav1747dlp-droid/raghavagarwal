@@ -1,0 +1,17 @@
+body { font-family: Arial; background: #f5f5f5; }
+.box, .container {
+    width: 300px; margin: 50px auto; padding: 20px;
+    background: #fff; border-radius: 10px;
+    box-shadow: 0 0 10px #ccc; text-align: center;
+}
+input, select, button {
+    width: 100%; padding: 10px; margin: 10px 0;
+}
+.nav {
+    padding: 10px; background: black; color: white;
+    display: flex; justify-content: space-between;
+}
+#docs div {
+    background: #fff; margin: 10px 0; padding: 10px;
+    border-radius: 5px;
+}

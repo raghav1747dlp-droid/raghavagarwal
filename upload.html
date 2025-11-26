@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Upload Document</h2>
+
+    <select id="category">
+        <option>Courier</option>
+        <option>Purchase Bill</option>
+        <option>Delivery Report</option>
+        <option>Other</option>
+    </select>
+
+    <input id="file" type="file">
+
+    <button onclick="uploadDoc()">Upload</button>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-firestore.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-storage.js"></script>
+
+<script src="firebase-config.js"></script>
+<script src="upload.js"></script>
+
+</body>
+</html>
